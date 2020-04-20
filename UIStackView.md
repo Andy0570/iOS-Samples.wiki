@@ -2,10 +2,12 @@
 
 因为 **UIStackView** 适用于StoryBoard 或者 NIB 情况下布局 UI 控件，因此参考了两个 Demo 学习使用： 
 
+
 * [【原文】iOS 9: Getting Started with UIStackView](https://code.tutsplus.com/tutorials/ios-9-getting-started-with-uistackview--cms-24193)
 * [【译文】 iOS 9: UIStackView 入门](http://www.cocoachina.com/ios/20150623/12233.html)
 * [【原文】An Introduction to Stack Views in iOS 9 and Xcode 7](https://www.appcoda.com/stack-views-intro/)
 * [【译文】iOS9 Xcode7 下的布局神器 Stack Views](https://www.jianshu.com/p/e81c9fb0bcd3)
+
 
 
 记录总结了几个重点内容：
@@ -18,7 +20,6 @@
 
 
 ## 一、UIStackView 布局属性
-
 ![属性检查器设置](http://upload-images.jianshu.io/upload_images/2648731-47dc95ea5f00d861.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 ![属性设置示意图](http://upload-images.jianshu.io/upload_images/2648731-4649e3d5d12d0ba1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/620)
@@ -123,9 +124,10 @@
 }
 ```
 
-![](http://upload-images.jianshu.io/upload_images/2648731-495260d9a8121237.gif?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-
+<p align="center" >
+  <img src="http://upload-images.jianshu.io/upload_images/2648731-495260d9a8121237.gif?imageMogr2/auto-orient/strip%7CimageView2/2/w/620" alt="项目名称" title="项目名称">
+</p>
 
 
 ## 三、使用 Size Class 适配 Stack View
@@ -161,6 +163,8 @@
 具体设置项如下所示：
 
 ![Size Class 设置](http://upload-images.jianshu.io/upload_images/2648731-6430cc15e5966ca1.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/620)
+
+
 
 
 
